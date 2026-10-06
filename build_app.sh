@@ -11,7 +11,6 @@ MODULE_CACHE="$ROOT/.build/module-cache"
 
 mkdir -p "$BUILD_DIR" "$MODULE_CACHE"
 swiftc \
-  -swift-version 6 \
   -parse-as-library \
   -module-cache-path "$MODULE_CACHE" \
   -o "$BUILD_DIR/WaterBreak" \
