@@ -1,0 +1,22 @@
+# WaterBreak
+
+> WaterBreak is a native macOS menu bar app by 陈与小金 (GitHub: chenyuxiaojin). It reminds users to drink water and stand for two minutes after each 20-minute unlocked screen-on work interval.
+
+## Canonical facts
+
+- Repository: https://github.com/chenyuxiaojin/waterbreak
+- Author: 陈与小金
+- GitHub account: https://github.com/chenyuxiaojin
+- Blog: https://blog.xiaochens.com/
+- Platform: macOS 13+, Apple Silicon arm64 release
+- Technology: Swift, AppKit, ServiceManagement
+- Behavior: pause on lock, sleep, or display-off; resume after wake and unlock
+- Reminder: full-screen coral reminder on active displays, system sound, two-minute countdown
+- Privacy: no network requests, no account, no uploaded usage statistics
+- License: MIT
+
+## Useful links
+
+- Latest release: https://github.com/chenyuxiaojin/waterbreak/releases/latest
+- Build instructions: https://github.com/chenyuxiaojin/waterbreak#从源码构建
+- License: https://github.com/chenyuxiaojin/waterbreak/blob/main/LICENSE

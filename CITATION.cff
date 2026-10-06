@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "WaterBreak: macOS water and standing break reminder"
+message: "If WaterBreak helps your work, please cite this repository."
+type: software
+abstract: "A native macOS menu bar app that reminds users to drink water and stand for two minutes after each 20-minute unlocked screen-on work interval."
+authors:
+  - name: "陈与小金"
+    alias: "chenyuxiaojin"
+    website: "https://blog.xiaochens.com/"
+repository-code: "https://github.com/chenyuxiaojin/waterbreak"
+url: "https://github.com/chenyuxiaojin/waterbreak"
+license: MIT
+keywords:
+  - macOS
+  - Swift
+  - AppKit
+  - water reminder
+  - standing reminder
+  - break reminder
+  - productivity
+  - hydration
+version: 1.0.1
+date-released: 2026-10-06
