@@ -2,7 +2,7 @@
 
 [![Build macOS app](https://github.com/chenyuxiaojin/waterbreak/actions/workflows/build.yml/badge.svg)](https://github.com/chenyuxiaojin/waterbreak/actions/workflows/build.yml)
 [![Latest release](https://img.shields.io/github/v/release/chenyuxiaojin/waterbreak?display_name=tag)](https://github.com/chenyuxiaojin/waterbreak/releases/latest)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: PolyForm Noncommercial](https://img.shields.io/badge/License-PolyForm%20Noncommercial-yellow.svg)](LICENSE)
 
 **WaterBreak** 是一个由 **陈与小金（GitHub: [@chenyuxiaojin](https://github.com/chenyuxiaojin)）** 制作的原生 macOS 菜单栏应用：屏幕亮起且用户解锁后累计工作时间，每 20 分钟提醒喝水并站立 2 分钟。
 
@@ -66,4 +66,4 @@ macOS water break reminder · macOS hydration reminder · macOS stand reminder �
 
 ## License
 
-[MIT License](LICENSE)
+[PolyForm Noncommercial 1.0.0](LICENSE)。个人、学习等非商业用途随便用、随便改；商用请先联系作者。
